@@ -8,7 +8,9 @@ function HabitList({ habits }) {
       ) : (
         <ul>
           {habits.map((habit, index) => (
-            <li key={index}>{habit}</li>
+            <li key={index}>
+  <strong>{habit.name}</strong> - {habit.category} ({habit.frequency})
+</li>
           ))}
         </ul>
       )}

@@ -1,16 +1,92 @@
-# React + Vite
+# Habit Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Habit Tracker web application built using React and Vite. It allows users to add, manage, and track their daily habits.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new habits
+- View and manage existing habits
+- Track habits
+- Simple and responsive user interface
+- Client-side data persistence using LocalStorage
+- Navigation between different pages using React Router
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- React Router
+- JavaScript
+- CSS
+- LocalStorage
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── HabitForm.jsx
+│   ├── HabitList.jsx
+│   └── HabitItem.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── About.jsx
+│
+├── App.jsx
+└── main.jsx
+```
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to the project directory:
+
+```bash
+cd habit-tracker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will then be available at the local development URL provided by Vite.
+
+## 📚 What I Learned
+
+Through this project, I practiced:
+
+- Building reusable React components
+- Managing state in React
+- Handling user input and forms
+- Using React Router for navigation
+- Persisting data using LocalStorage
+- Structuring a React application
+- Working with Vite for development
+
+## 🔮 Future Improvements
+
+- Habit completion streaks
+- Progress statistics and visualizations
+- Habit reminders
+- User authentication
+- Backend/database integration
+- Improved mobile responsiveness
+
+## 👩‍💻 Author
+
+**Anuska Sarkar**
